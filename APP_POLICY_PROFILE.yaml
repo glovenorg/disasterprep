@@ -1,0 +1,23 @@
+app_identity:
+  app_name: Disaster Prep Checklist
+  package_name: org.gloven.disasterprep
+  developer_display_name: ApocalypseNever
+  support_email: z19690976@gmail.com
+  privacy_policy_url: https://gloven.org/privacy/disasterprep (placeholder)
+
+target_audience:
+  primary_age_group: "Everyone"
+  includes_children: false
+  family_friendly: false
+
+category: Tools
+
+data_practices:
+  collection:
+    - data_type: "Checklist Data"
+      purpose: "App Functionality"
+      collected: true
+      storage: "Local Application Storage"
+      shared: false
+  sharing:
+    - none: true

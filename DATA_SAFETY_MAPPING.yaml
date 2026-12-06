@@ -1,0 +1,9 @@
+mapping:
+  - data_type: "User Content (Checklists)"
+    collected: true
+    purpose: "Functionality"
+    storage: "Local"
+    shared: false
+
+safety_section_csv_preview:
+  - "No personal data collected. Checklists stored locally."
